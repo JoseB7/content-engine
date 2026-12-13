@@ -2,7 +2,7 @@
 
 A content system I designed for a local services business. It turns an SEO keyword roadmap into finished, on-brand articles: ideas are generated, drafts are checked automatically, and a human proofreads before anything goes live.
 
-The goal was simple: **cut the repetitive work so the time goes where it pays off, which is intentional SEO linking.**
+The goal was simple: **cut the repetitive work so the time goes where it pays off, which is GOOD SEO.**
 
 > This repo is a case study. It shows the process, not the production tool. All examples are invented.
 
